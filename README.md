@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 
 🔭 I’m currently working on fGBA, a Gameboy, Gameboy Color & Gameboy Advance emulator for mobile.<br/>
 👯 I’m looking to collaborate on - A LINQ like API for generating EdgeQL queries in .NET for use with Gel.Net.Driver<br/>
-🌱 I’m currently learning - [Machine learning Specialization](https://www.coursera.org/specializations/machine-learning-introduction) @ Coursera & Golang <br/>
+🌱 I’m currently learning - [Machine learning Specialization](https://www.coursera.org/specializations/machine-learning-introduction) @ Coursera & Rust <br/>
 💬 Ask me about .NET, Angular, Flutter or surfing <br/>
 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/daniel-foord-27601b84/)<br/>
     
